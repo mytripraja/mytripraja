@@ -1,0 +1,10 @@
+{
+  "description": "Explore an all-in-one travel companion for India, helping travellers book transport and stays, plan trips with AI, track journeys, and share travel stories.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
